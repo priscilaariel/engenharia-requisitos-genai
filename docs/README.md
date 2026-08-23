@@ -29,7 +29,7 @@ sobre-o-uso-de-ia.md            registro do que foi pedido, aceito e descartado
 
 ## Por que esses artefatos e não outros
 
-Nenhuma escolha de artefato foi feita "porque é o padrão do curso". O motivo prático: com 14 pendências ainda abertas (5 delas travando decisões de fundo, ver `analise-critica/pontos-em-aberto.md`), qualquer artefato pesado demais vira retrabalho na primeira resposta que chegar da Eventus.
+Nenhuma escolha de artefato foi feita "porque é o padrão do curso". O motivo prático: com 14 pendências ainda abertas (5 delas travando decisões de fundo, ver `analise/pontos-em-aberto.md`), qualquer artefato pesado demais vira retrabalho na primeira resposta que chegar da Eventus.
 
 - **História de usuário** porque cada fala da elicitação já vem em primeira pessoa, traduzir direto preserva o motivo por trás do pedido, que é o que orienta prioridade.
 - **Critérios dado/quando/então** porque boa parte das falas usa termo vago ("rapidamente", "em tempo real", "alguns casos") e esse formato obriga a substituir por algo que dá para testar.
